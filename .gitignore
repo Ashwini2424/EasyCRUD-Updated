@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+application-local.properties
+*.pem
+*.key
+target/
+node_modules/
+.aws/
